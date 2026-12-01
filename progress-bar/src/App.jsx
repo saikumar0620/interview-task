@@ -9,8 +9,8 @@ function App() {
   const [isComplete, setIsComplete] = useState(false)
 
   function handleStart() {
-    // setProgress(0)
-    // setIsComplete(false)
+    setProgress(0)
+    setIsComplete(false)
     const interval = setInterval(() => {
       setProgress((prevProgress) => {
         if (prevProgress >= 100) {
@@ -18,10 +18,11 @@ function App() {
           setIsComplete(true)
           return 100
         }
-        return prevProgress + 1
+        return prevProgress +1
       })
-    }, 30)
+    },30)
   }
+  
 
 
   return (
