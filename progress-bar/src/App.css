@@ -1,0 +1,170 @@
+/* .page-shell {
+  width: min(100%, 1120px);
+  min-height: 100svh;
+  margin: 0 auto;
+  padding: 32px;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 24px;
+  box-sizing: border-box;
+}
+
+.progress-card {
+  width: min(100%, 520px);
+  padding: 38px;
+  border: 1px solid #e9e7e2;
+  border-radius: 18px;
+  background: #fffefa;
+  box-shadow: 0 24px 70px rgb(48 43 33 / 8%);
+  box-sizing: border-box;
+}
+
+.card-topline,
+.progress-heading,
+.card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.eyebrow,
+.status,
+.progress-heading,
+.card-footer,
+.page-note {
+  font-size: 13px;
+}
+
+.eyebrow {
+  color: #79756b;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #79756b;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #d89442;
+  box-shadow: 0 0 0 3px rgb(216 148 66 / 13%);
+}
+
+.status-complete .status-dot {
+  background: #43866f;
+  box-shadow: 0 0 0 3px rgb(67 134 111 / 13%);
+}
+
+.progress-card h1 {
+  margin: 36px 0 8px;
+  color: #252820;
+  font-size: clamp(28px, 5vw, 36px);
+  font-weight: 550;
+  letter-spacing: -0.045em;
+  line-height: 1.15;
+}
+
+.description {
+  color: #79756b;
+  font-size: 15px;
+}
+
+.progress-heading {
+  margin-top: 38px;
+  color: #69675e;
+}
+
+.percentage {
+  color: #252820;
+  font-variant-numeric: tabular-nums;
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+
+.percent-sign {
+  margin-left: 1px;
+  color: #918e84;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.progress-track {
+  height: 10px;
+  margin-top: 12px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #eeece5;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #c37c42 0%, #e2aa60 100%);
+  box-shadow: 0 0 16px rgb(195 124 66 / 24%);
+  will-change: width;
+}
+
+.card-footer {
+  margin-top: 18px;
+  color: #918e84;
+}
+
+.restart-button {
+  padding: 6px 0 6px 10px;
+  border: 0;
+  color: #65523d;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+}
+
+.restart-button span {
+  display: inline-block;
+  margin-left: 4px;
+  transition: transform 160ms ease;
+}
+
+.restart-button:hover span {
+  transform: translate(2px, -2px);
+}
+
+.restart-button:focus-visible {
+  border-radius: 4px;
+  outline: 2px solid #c37c42;
+  outline-offset: 3px;
+}
+
+.page-note {
+  color: #9a968c;
+}
+
+@media (max-width: 520px) {
+  .page-shell {
+    padding: 20px;
+  }
+
+  .progress-card {
+    padding: 28px 24px;
+  }
+
+  .progress-card h1 {
+    margin-top: 30px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+  }
+} */
