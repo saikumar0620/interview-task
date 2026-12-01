@@ -9,8 +9,18 @@ function App() {
   const [isComplete, setIsComplete] = useState(false)
 
   function handleStart() {
-    setIsComplete()
     setProgress(true)
+    // setIsComplete(0)
+    const intervel = setInterval(() => {
+      setProgress((prevProgress) => {
+        if (prevProgress >= 100) {
+          clearInterval(intervel)
+          setIsComplete(true)
+          return 100;
+        }
+        return prevProgress +1
+      })
+    },30)
     }
   
 
